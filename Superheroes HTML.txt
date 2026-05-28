@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Superheroes</title>
+</head>
+<body>
+<h1>Superheroes</h1>
+<p>
+ 
+<h2>Why Superheroes Are Popular</h2>
+<p>
+These spectacular characters live on in legend and have become a major part of everyday media today because of the movies and TV shows that feature them. Superheroes inspire audiences through incredible storylines filled with action, adventure, and meaningful lessons about courage, responsibility, and teamwork. Their popularity can also be seen through the many fans who create detailed cosplays, artwork, videos, and online discussions dedicated to their favorite heroes and villains. From comic books to blockbuster films, superheroes continue to influence pop culture and bring people together through shared excitement and creativity.
+<h2>Famous Superheroes</h2>
+There are many famous Superheroes, all for various reasons from storylines, to relatablility, and depictions. The most notable one is Spider-Man, the New York-based Superhero 
+<p>
+<h2>Superhero Movies</h2>
+<p>
+Spider-Man was the one of the first major Marvel Superheroes to hit the big screen, even though the first X-Men movie came out back in 2000. However Spider-Man has been more successful with 11 movie appearances, plus upcoming movies Spider-Man: Brand New Day, and Spider-Man: Beyond the Spider-Verse.
+<p>
+
+<h2>Qualities of Spider-Man in Popular media
+<ul>
+    <li>Costume</li>
+    <li>Relatablility of Struggles or Beginning</li>
+    <li>Actor Depiction</li>
+    <li>Vllians/Rivals that the audience can either hate or feel sorry for</li>
+    <li>Use of Skill and Powers</li>
+<ul>
+
+<p>
+ To learn more about Spider-Man, visit
+    <a href="https://www.marvel.com" target="_blank">Marvel's official website</a>.
+</p>
+
+ <img 
+    src="https://static.wikia.nocookie.net/spiderman-films/images/e/eb/Spider-Man_-_Profile_Pic.png/revision/latest?cb=20211223000645" 
+    alt="Superhero silhouette"
+    width="300"
+</body>
+</html>
